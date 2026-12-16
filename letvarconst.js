@@ -29,6 +29,6 @@ console.log(bigNum);
 console.log(typeof bigNum);
 
 //symbol
-let symbol=Symbol("unique");
+let symbol=Symbol("unique");  // Incase of symbol we can use Symbol.for() to create a global symbol
 console.log(symbol);
 console.log(typeof symbol);
