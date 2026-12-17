@@ -1,0 +1,48 @@
+// Arithmetic Operations in Javascript
+let num1 = 10;
+let num2 = 5;
+console.log("Addition: " + (num1 + num2)); // Output: 15
+console.log("Subtraction: " + (num1 - num2)); // Output: 5
+console.log("Multiplication: " + (num1 * num2)); // Output: 50
+console.log("Division: " + (num1 / num2)); // Output: 2
+console.log("Modulus: " + (num1 % num2)); // Output: 0
+console.log("Exponentiation: " + (num1 ** num2)); // Output: 100000
+console.log("Increment: " + (++num1)); // Output: 11
+console.log("Decrement: " + (--num2)); // Output: 4
+
+//Logical Operators
+let a = true;
+let b = false;
+console.log("Logical AND: " + (a && b)); // Output: false
+console.log("Logical OR: " + (a || b)); // Output: true
+console.log("Logical NOT: " + (!a)); // Output: false
+console.log("Logical NOT: " + (!b)); // Output: true
+console.log("Logical NOT: " + (!a && !b)); // Output: false
+console.log("Logical NOT: " + (!a || !b)); // Output: true
+
+//Practical Example
+let age = 20;
+let isStudent = true;
+if (age >= 18 && isStudent) {
+    console.log("You are eligible for student discount.");
+}
+else {
+    console.log("You are not eligible for student discount.");
+}
+
+//Comparison Operators
+let x = 10;
+let y = 20;
+console.log("Equal to: " + (x == y));
+console.log("Not equal to: " + (x != y));
+console.log("Greater than: " + (x > y));
+console.log("Less than: " + (x < y));
+console.log("Greater than or equal to: " + (x >= y));
+console.log("Less than or equal to: " + (x <= y));
+
+//Assignment Operators
+let z = 10;
+z += 5;
+console.log("Addition Assignment: " + z); // Output: 15
+z -= 3;
+console.log("Subtraction Assignment: " + z);
